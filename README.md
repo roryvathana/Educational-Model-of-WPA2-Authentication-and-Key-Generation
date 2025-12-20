@@ -76,3 +76,4 @@ The simulation highlights how nonces, MAC addresses, and derived keys work toget
 Clone the repository:
 ```bash
 git clone https://github.com/roryvathana/Educational-Model-of-WPA2-Authentication-and-Key-Generation.git
+go run ./cmd/wpa2cli
