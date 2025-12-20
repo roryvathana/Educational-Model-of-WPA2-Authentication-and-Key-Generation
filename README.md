@@ -53,6 +53,7 @@ High-level flow:
 4. PTK is derived from PMK, nonces, and MAC addresses
 5. PTK is split into KCK, KEK, and TK
 6. MIC is generated and validated for EAPOL messages
+<img width="891" height="471" alt="4way" src="https://github.com/user-attachments/assets/bbebd5ae-5589-4b19-88a9-4c6c4e1d78ac" />
 
 ---
 
