@@ -1,0 +1,41 @@
+[
+    {
+        "_comment_PMK": "PMK must be 32 bytes (64 hex chars)",
+        "_comment_MAC": "MAC must be 6 bytes (12 hex chars)",
+        "_comment_NONCE": "Nonce must be 32 bytes (64 hex chars)",
+
+        "PMK": "a3f91bc27bb5e1d93f0a7264c3a9f8c7d5be401f92cc1a4e66f11d0a2ae4bc09",
+        "AUTH-MAC": "d4f1a2b33c9e",
+        "SUPP-MAC": "a9bb12d4e887",
+        "ANONCE": "98bc4fd12a6658e4ff12c9b7e21c0aa8347125df88b1c466928fa10dbe22a49e",
+        "SNONCE": "6ac8f1d04b33a990fe21d7f24ce9b781e341ccf88ea56d2cb147ab33e5120bdf"
+    },
+    {
+        "PMK": "e18c22f44b93c091cab7a19df1bc6670e0fa1cc7727e5538281f09c7c61be810",
+        "AUTH-MAC": "baf113449912",
+        "SUPP-MAC": "ccd9aa334211",
+        "ANONCE": "d99ef3421aa4e11c0b94cf6d778ac2233f037e9cd858ce4bfa003d00848c9dab",
+        "SNONCE": "2448f12bfaa1448937cdee7c87d88bcac5f4e15b8b95c88287ae772cf0af9fea"
+    },
+    {
+        "PMK": "c71b88ffd9e93bc10a44c11d45f7e6ef24a7c09dc9e848463ab1a9274b453203",
+        "AUTH-MAC": "f122ab441095",
+        "SUPP-MAC": "e3b2c911aa08",
+        "ANONCE": "114a8d30cb79322ec88ecfbef23cd7d1a09d9f7366aa4d7c11744bb0e9f7a1c1",
+        "SNONCE": "55e9cdd1a33de099af2ed78dd5b004fc79fcd02a6de8822bd99cc1a31372e8c0"
+    },
+    {
+        "PMK": "8c0b4f2332abc91effd3aa00bfa16e179bd1c441e9a7c5feded545ec221efc0f",
+        "AUTH-MAC": "de9934aaf877",
+        "SUPP-MAC": "aa54c9b2109f",
+        "ANONCE": "02fe91a7caae1234719dcad988c01fc49a22cdb9b07e8de7bc4a88d37c393488",
+        "SNONCE": "f91cd88e759b03a9e1346b0dd99dd17d4d38c7e531bf8bfe1f44aa6e0831aa87"
+    },
+    {
+        "PMK": "0df9e711bcaa0c5a8cff87e1336d91f3e0a2ddc561617045b43f7d0547c0e80a",
+        "AUTH-MAC": "ac4e1199cf22",
+        "SUPP-MAC": "fd9110204bbe",
+        "ANONCE": "e8f92caa1174d5c39fe889bf3bd2a9af33c0b66ef4258a2ae99817c2f137d390",
+        "SNONCE": "7c44f91bc3f1210de99cd0c77aa86991dfef1acb880b34118a2d04d739580493"
+    }
+]

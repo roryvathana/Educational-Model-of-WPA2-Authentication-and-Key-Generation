@@ -1,0 +1,14 @@
+{
+  "ANONCE": "2a9c4e0e7af992550b2fe89bbd86096ece5e7185d31b97f2e8ba7206fde2da3d",
+  "AuthMAC": "d4f1a2b33c9e",
+  "KCK": "d92313d46041d5cb92a53b5bf7c67e9e",
+  "KEK": "a8b9d8fa01afda90d25ab90b20ed1b47",
+  "MIC": "7588028851e89eba570a3f83055a5387",
+  "PMK": "84a454a4fb5ecbb58995d02df5ce6bf5175ba0f792465fc017675f721eb77126",
+  "PSK": "password12345",
+  "PTK": "d92313d46041d5cb92a53b5bf7c67e9ea8b9d8fa01afda90d25ab90b20ed1b4755d936f374113c5caa11ced7092f9632cd4ba03ba6f7736e5c976c0e2ce4a466",
+  "SNONCE": "8701fa81add0f0391faa0300e835c46a112cce7a5521cfdcd7f956c487581ff9",
+  "SSID": "HomeNet",
+  "SuppMAC": "a9bb12d4e887",
+  "TK": "55d936f374113c5caa11ced7092f9632"
+}

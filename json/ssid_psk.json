@@ -1,0 +1,63 @@
+[
+  {
+    "ssid": "HomeNet1",
+    "psk": "password12345"
+  },
+  {
+    "ssid": "CoffeeShop24",
+    "psk": "latteplease1"
+  },
+  {
+    "ssid": "TinhPhoneHotspot",
+    "psk": "ma12345678"
+  },
+  {
+    "ssid": "DragonWifi",
+    "psk": "firebreath99"
+  },
+  {
+    "ssid": "StudyRoom",
+    "psk": "ilovecyber1"
+  },
+  {
+    "ssid": "GamingHouse",
+    "psk": "valorant2025"
+  },
+  {
+    "ssid": "CADT_Lab",
+    "psk": "cadt2025test"
+  },
+  {
+    "ssid": "SmoothSignal",
+    "psk": "wifiisfast"
+  },
+  {
+    "ssid": "KiriHome",
+    "psk": "kiripassword"
+  },
+  {
+    "ssid": "MyRouterTest",
+    "psk": "testwifi11"
+  },
+
+  {
+    "ssid": "OfficeSecureNet",
+    "psk": "S3cur3!Passw0rd2025"
+  },
+  {
+    "ssid": "LabResearchAP",
+    "psk": "Crypto!Toolkit#58"
+  },
+  {
+    "ssid": "CloudRoom",
+    "psk": "NetDev-StrongKey88"
+  },
+  {
+    "ssid": "IoT_TestBed",
+    "psk": "IoT#SecureKey558"
+  },
+  {
+    "ssid": "CampusMeshX",
+    "psk": "MeshNet-2025-Encrypted"
+  }
+]
